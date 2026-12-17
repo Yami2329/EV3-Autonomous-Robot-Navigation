@@ -1,0 +1,22 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it as follows."
+title: "Autonomous Multi-Robot Convoy Navigation Using LEGO Mindstorms EV3"
+type: software
+authors:
+  - family-names: Akele
+    given-names: Yamral Kassanew
+    affiliation: Georgia Southern University
+  - family-names: Ozen
+    given-names: Eray
+    affiliation: Georgia Southern University
+version: 1.0.0
+date-released: 2026-12-17
+repository-code: "https://github.com/Yami2329/EV3-Autonomous-Robot-Navigation"
+keywords:
+  - Autonomous Robotics
+  - Multi-Robot Systems
+  - LEGO Mindstorms EV3
+  - PD Control
+  - Mechatronics
+  - Python
